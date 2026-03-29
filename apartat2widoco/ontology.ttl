@@ -1,0 +1,422 @@
+@prefix : <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#> .
+
+<http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#affectsDevice
+:affectsDevice rdf:type owl:ObjectProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range :Device .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#associatedWithRisk
+:associatedWithRisk rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Incident ;
+                    rdfs:range :Risk .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#belongsToRegulatoryFramework
+:belongsToRegulatoryFramework rdf:type owl:ObjectProperty ;
+                              rdfs:domain :Device ;
+                              rdfs:range :RegulatoryFramework .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#correctsIncident
+:correctsIncident rdf:type owl:ObjectProperty ;
+                  rdfs:domain :CorrectiveAction ;
+                  rdfs:range :Incident .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#hasManufacturer
+:hasManufacturer rdf:type owl:ObjectProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain :Device ;
+                 rdfs:range :Manufacturer .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#hasRiskClass
+:hasRiskClass rdf:type owl:ObjectProperty ;
+              rdfs:domain :Device ;
+              rdfs:range :RiskClass .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#actionType
+:actionType rdf:type owl:DatatypeProperty ;
+            rdfs:domain :CorrectiveAction ;
+            rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#authorizationNumber
+:authorizationNumber rdf:type owl:DatatypeProperty ;
+                     rdfs:domain :Manufacturer ;
+                     rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#country
+:country rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Manufacturer ;
+         rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#deviceID
+:deviceID rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Device ;
+          rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#deviceName
+:deviceName rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Device ;
+            rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#manufacturerName
+:manufacturerName rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Manufacturer ;
+                  rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#outcome
+:outcome rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Incident ;
+         rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#reportDate
+:reportDate rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#riskName
+:riskName rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Risk ;
+          rdfs:range xsd:string .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#BiologicalRisk
+:BiologicalRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassA
+:ClassA rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassB
+:ClassB rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassC
+:ClassC rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassD
+:ClassD rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassI
+:ClassI rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassIII
+:ClassIII rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassIIa
+:ClassIIa rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassIIb
+:ClassIIb rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClinicalRisk
+:ClinicalRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#CorrectiveAction
+:CorrectiveAction rdf:type owl:Class ;
+                  rdfs:subClassOf :Entity ;
+                  rdfs:label "An action taken to mitigate or eliminate risks associated with incidents" ,
+                             "CorrectiveAction" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#Device
+:Device rdf:type owl:Class ;
+        rdfs:subClassOf :Entity ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasManufacturer ;
+                          owl:someValuesFrom :Manufacturer
+                        ] ;
+        rdfs:comment "A medical or in vitro diagnostic device registered in EUDAMED" ;
+        rdfs:label "Device" ;
+        rdfs:seeAlso "http://dbpedia.org/resource/Medical_device" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#EUManufacturer
+:EUManufacturer rdf:type owl:Class ;
+                rdfs:subClassOf :Manufacturer .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#Entity
+:Entity rdf:type owl:Class ;
+        rdfs:comment "Top-level class representing any entity in the ontology" ;
+        rdfs:label "Entity" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#FSCA
+:FSCA rdf:type owl:Class ;
+      rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#IVDDevice
+:IVDDevice rdf:type owl:Class ;
+           rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#IVDR
+:IVDR rdf:type owl:Class ;
+      rdfs:subClassOf :RegulatoryFramework .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ImplantableDevice
+:ImplantableDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf :Entity ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :affectsDevice ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :Device
+                          ] ;
+          rdfs:comment "An event or occurrence related to a device that may cause harm" ;
+          rdfs:label "Incident" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#MDR
+:MDR rdf:type owl:Class ;
+     rdfs:subClassOf :RegulatoryFramework .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#Manufacturer
+:Manufacturer rdf:type owl:Class ;
+              rdfs:subClassOf :Entity ;
+              rdfs:comment "An organization responsible for producing medical devices" ;
+              rdfs:label "Manufacturer" ;
+              rdfs:seeAlso "http://dbpedia.org/resource/Manufacturer" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#MedicalDevice
+:MedicalDevice rdf:type owl:Class ;
+               rdfs:subClassOf :Device .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#NonEUManufacturer
+:NonEUManufacturer rdf:type owl:Class ;
+                   rdfs:subClassOf :Manufacturer .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#NonSeriousIncident
+:NonSeriousIncident rdf:type owl:Class ;
+                    rdfs:subClassOf :Incident .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#RegulatoryFramework
+:RegulatoryFramework rdf:type owl:Class ;
+                     rdfs:subClassOf :Entity ;
+                     rdfs:comment "A regulatory system governing medical devices in the European Union" ;
+                     rdfs:label "Regulatory Framework" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#Risk
+:Risk rdf:type owl:Class ;
+      rdfs:subClassOf :Entity ;
+      rdfs:comment "A potential hazard associated with the use of a device" ;
+      rdfs:label "Risk" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#RiskClass
+:RiskClass rdf:type owl:Class ;
+           rdfs:subClassOf :Entity ;
+           rdfs:comment "A classification indicating the level of risk associated with a device" ;
+           rdfs:label "Risk Class" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#SafetyNotice
+:SafetyNotice rdf:type owl:Class ;
+              rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :Incident .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#TechnicalRisk
+:TechnicalRisk rdf:type owl:Class ;
+               rdfs:subClassOf :Risk .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#ClassIII
+:ClassIII rdf:type owl:NamedIndividual .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#DEV_001
+:DEV_001 rdf:type owl:NamedIndividual ;
+         :belongsToRegulatoryFramework :MDR ;
+         :hasManufacturer :MAN_001 ;
+         :hasRiskClass :ClassIII ;
+         :deviceID "DEV-001" ;
+         :deviceName "Example Device" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#FSCA_001
+:FSCA_001 rdf:type owl:NamedIndividual ;
+          :correctsIncident :INC_001 ;
+          :actionType "Recall" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#INC_001
+:INC_001 rdf:type owl:NamedIndividual ;
+         :affectsDevice :DEV_001 ;
+         :reportDate "2024-01-15" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#MAN_001
+:MAN_001 rdf:type owl:NamedIndividual ;
+         :country "Andorra" ;
+         :manufacturerName "Example Manufacturer" .
+
+
+###  http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7#MDR
+:MDR rdf:type owl:NamedIndividual .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+<http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/c> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/i> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/d> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/m> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "S1" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :affectsDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/i> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Incident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/i>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "S2" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :correctsIncident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/c> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/i>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :CorrectiveAction ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/c>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "S3" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :hasManufacturer ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/d> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/m>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Device ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/xavier/ontologies/2026/2/untitled-ontology-7/d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
